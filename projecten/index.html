@@ -21,7 +21,8 @@
     <a class="brand" href="../" aria-label="De Jong B.V., naar de homepage">
       <img src="../img/logo.png" alt="De Jong B.V. Innovative Landscaping Solutions" width="405" height="164">
     </a>
-    <nav class="nav" aria-label="Hoofdmenu">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Hoofdmenu">
       <a href="../diensten/">Diensten</a>
       <a href="../projecten/" aria-current="page">Projecten</a>
       <a href="../over-ons/">Over ons</a>
@@ -72,7 +73,7 @@
       </li>
       <li class="step">
         <img class="step-img" src="../img/boatyard-crew.jpg" alt="De ploeg legt grijze klinkers op het terrein van Boatyard" width="1600" height="1200" loading="lazy">
-        <div class="step-in"><div class="step-box"><h3>Het werk moet gedaan worden</h3><p>Steen voor steen, met de hand gelegd.</p></div></div>
+        <div class="step-in"><div class="step-box"><h3>Het werk moet gedaan worden</h3><p>Steen voor steen.</p></div></div>
       </li>
       <li class="step">
         <img class="step-img" src="../img/courtyard-street.jpg" alt="Rood-bruine klinkers in keperverband langs de woningen van Courtyard Bonaire" width="1067" height="800" loading="lazy">
@@ -83,7 +84,7 @@
 
   <section class="zoom" aria-label="Van de straat naar de steen">
     <div class="zoom-stage">
-      <img class="zoom-b" src="../img/courtyard-path.jpg" alt="Klinkers in keperverband van dichtbij, met de hand gelegd" width="1067" height="800" loading="lazy">
+      <img class="zoom-b" src="../img/courtyard-path.jpg" alt="Klinkers in keperverband van dichtbij" width="1067" height="800" loading="lazy">
       <img class="zoom-a" src="../img/courtyard-street.jpg" alt="De straat van Courtyard Bonaire met rood-bruine klinkers" width="1067" height="800" loading="lazy">
       <div class="zoom-cap"><div class="wrap"><div class="step-box"><h2>Steen voor steen</h2><p>Courtyard Bonaire. Van de straat naar de steen.</p></div></div></div>
     </div>
@@ -120,9 +121,9 @@
         </div>
       </li>
       <li class="row" data-type="zakelijk">
-        <a class="row-pic" href="../portfolio-item/bestratingen-voor-grandwindsock/"><img src="../img/grandwindsock-street.jpg" alt="Grijze klinkers voor de woningen van Grand Windsock" width="1000" height="508" loading="lazy"></a>
+        <a class="row-pic" href="../portfolio-item/bestratingen-voor-grandwindsock/"><img src="../img/grandwindsock-street.jpg" alt="Grijze klinkers voor de woningen van Grandwindsock" width="1000" height="508" loading="lazy"></a>
         <div class="row-copy">
-          <h3>Grand Windsock</h3>
+          <h3>Grandwindsock</h3>
           <p class="row-tag">Zakelijk</p>
           <p>Veel klinkers, banden, tegels en verschillende ondergronden.</p>
           <a class="row-go" href="../portfolio-item/bestratingen-voor-grandwindsock/">Bekijk het project</a>
@@ -196,7 +197,7 @@
         <div class="row-copy">
           <h3>Tuin met terras</h3>
           <p class="row-tag">Particulier</p>
-          <p>Terras en plantbedden die tegen de zon kunnen.</p>
+          <p>Terras en plantbedden.</p>
           <button class="row-go" type="button" data-lb-set="[{&quot;src&quot;: &quot;../img/garden-beds.jpg&quot;, &quot;alt&quot;: &quot;Plantbedden en een terras met uitzicht op de heuvel&quot;}, {&quot;src&quot;: &quot;../img/garden-table.jpg&quot;, &quot;alt&quot;: &quot;Houten tafel op een nieuw terras&quot;}, {&quot;src&quot;: &quot;../img/garden-terrace.jpg&quot;, &quot;alt&quot;: &quot;Terras met houten wand en palmen&quot;}]">Bekijk de foto's</button>
         </div>
       </li>
@@ -231,5 +232,6 @@
 <a class="dock" href="https://wa.me/5997011136?text=Bon%20dia%2C%20ik%20wil%20graag%20een%20prijs." target="_blank" rel="noopener">Vraag een prijs via WhatsApp</a>
 
 <script src="../js/projecten.js"></script>
+<script src="../js/nav.js"></script>
 </body>
 </html>

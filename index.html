@@ -21,7 +21,8 @@
     <a class="brand" href="./" aria-label="De Jong B.V., naar de homepage">
       <img src="img/logo.png" alt="De Jong B.V. Innovative Landscaping Solutions" width="405" height="164">
     </a>
-    <nav class="nav" aria-label="Hoofdmenu">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Hoofdmenu">
       <a href="diensten/">Diensten</a>
       <a href="projecten/">Projecten</a>
       <a href="over-ons/">Over ons</a>
@@ -54,7 +55,7 @@
   <section class="wrap lay-photo">
     <figure class="hero-photo">
       <img src="img/courtyard-street.jpg" alt="Rood-bruine klinkers in keperverband langs de woningen van Courtyard Bonaire" width="1067" height="800" fetchpriority="high">
-      <figcaption>Courtyard Bonaire. Klinkers in keperverband, met de hand gelegd.</figcaption>
+      <figcaption>Courtyard Bonaire. Klinkers in keperverband.</figcaption>
     </figure>
   </section>
 
@@ -83,7 +84,7 @@
       <figure class="m-b"><img src="img/zebra-done.jpg" alt="Zebrapad van witte en antraciet klinkers bij de luchthaven" loading="lazy" width="1000" height="508"><figcaption><b>Zebrapaden</b> Overheid</figcaption></figure>
       <figure class="m-c"><img src="img/boatyard-crew.jpg" alt="De ploeg legt grijze klinkers op het terrein van Boatyard" loading="lazy" width="1600" height="1200"><figcaption><b>Boatyard</b> Zakelijk</figcaption></figure>
       <figure class="m-d"><img src="img/pool-terrace.jpg" alt="Terras van grote tegels rond een nieuw zwembad" loading="lazy" width="1200" height="1600"><figcaption><b>Terras rond zwembad</b> Particulier</figcaption></figure>
-      <figure class="m-e"><img src="img/palms-lot.jpg" alt="Parkeerterrein met palmen van bovenaf" loading="lazy" width="1000" height="506"><figcaption><b>Grand Windsock</b> Projectbouw</figcaption></figure>
+      <figure class="m-e"><img src="img/palms-lot.jpg" alt="Parkeerterrein met palmen van bovenaf" loading="lazy" width="1000" height="506"><figcaption><b>Grandwindsock</b> Projectbouw</figcaption></figure>
     </div>
   </section>
 
@@ -98,7 +99,7 @@
     <h2>Wat we doen</h2>
     <ul class="svc-list">
       <li><a href="diensten/straatwerk-en-sierbestrating/"><b>Straatwerk en sierbestrating</b><span>Opritten, terrassen en pleinen, in elk legpatroon.</span></a></li>
-      <li><a href="diensten/grondwerk-en-riolering/"><b>Grondwerk en riolering</b><span>Ophogen, egaliseren en afwateren. De basis onder de steen.</span></a></li>
+      <li><a href="diensten/grondwerk-en-riolering/"><b>Grondwerk en riolering</b><span>Greppels, vijvers en sleuven voor riolering, gas, licht en water.</span></a></li>
       <li><a href="diensten/infrastructuur/"><b>Infrastructuur</b><span>Wegen, stoepen en zebrapaden voor de overheid.</span></a></li>
       <li><a href="diensten/hovenierswerk/"><b>Hovenierswerk</b><span>Tuinen, parken en tentoonstellingen.</span></a></li>
     </ul>
@@ -139,5 +140,6 @@
 
 <script src="js/hero.js" defer></script>
 <script src="site.js"></script>
+<script src="js/nav.js"></script>
 </body>
 </html>

@@ -252,7 +252,7 @@
     var r = sec.getBoundingClientRect();
     var hh = parseFloat(getComputedStyle(sec).getPropertyValue("--hh")) || 76;
     var run = sec.offsetHeight - stage.offsetHeight;
-    return run > 0 ? clamp((hh - r.top) / run, 0, 1) : 1;
+    return run > 0 ? 0.14 + 0.86 * clamp((hh - r.top) / run, 0, 1) : 1;
   }
 
   function frame() {

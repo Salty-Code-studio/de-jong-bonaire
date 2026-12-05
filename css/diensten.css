@@ -1,5 +1,4 @@
 /* diensten pages */
-.nav a[aria-current="page"] { color: var(--orange); }
 .d-hero { position: relative; margin: 0; }
 .d-hero img { width: 100%; height: min(78vh, 760px); min-height: 420px; object-fit: cover; }
 .d-hero::after { content: ""; position: absolute; inset: 0; background: rgb(10 20 45 / .22); pointer-events: none; }
