@@ -1,0 +1,26 @@
+/* scroll-driven paving hero */
+.lay { --hh: 76px; position: relative; height: 330vh; background: #ded1af; }
+.lay-stage { position: sticky; top: var(--hh); height: calc(100vh - var(--hh)); height: calc(100svh - var(--hh)); overflow: hidden; }
+.lay-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #ded1af; }
+.lay-copy { position: absolute; inset: 0; display: flex; align-items: flex-end; pointer-events: none; }
+.lay-card { pointer-events: auto; width: 100%; padding: 22px 0 24px; display: grid; gap: 18px;
+  background: rgb(255 255 255 / var(--card, 0)); box-shadow: 0 0 0 100vw rgb(255 255 255 / var(--card, 0)); clip-path: inset(0 -100vw); }
+.lay-card h1 { font-size: clamp(40px, 6.6vw, 100px); }
+.lay .hero-side { display: flex; align-items: center; justify-content: space-between; gap: 22px 40px; flex-wrap: wrap; }
+.lay .hero-side p { color: var(--ink); font-size: 21px; max-width: 46ch; }
+.lay-photo { padding-top: 24px; }
+.lay-photo .hero-photo { margin: 0; }
+.lay-photo .hero-photo img { width: 100%; aspect-ratio: 16 / 7.4; object-fit: cover; object-position: 50% 62%; }
+
+@media (max-width: 860px) {
+  .lay { --hh: 64px; height: 300vh; }
+  .lay-card { padding: 18px 16px 18px 0; gap: 16px; }
+  .lay-card h1 { font-size: 9.6vw; }
+  .lay .hero-side p { font-size: 17px; }
+  .lay-photo { padding-top: 8px; }
+  .lay-photo .hero-photo img { aspect-ratio: 4 / 3.4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lay { height: auto; }
+  .lay-stage { position: relative; top: 0; height: 90vh; height: 90svh; }
+}

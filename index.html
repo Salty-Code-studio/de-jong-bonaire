@@ -12,6 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/courtyard-street.jpg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/hero.css">
 </head>
 <body>
 
@@ -35,12 +36,22 @@
 
 <main>
 
-  <section class="hero wrap">
-    <h1>Straatwerk<br>op Bonaire</h1>
-    <div class="hero-side">
-      <p>Opritten, terrassen, pleinen en wegen. Voor de overheid, voor aannemers en voor u thuis.</p>
-      <a class="btn" href="https://wa.me/5997011136?text=Bon%20dia%2C%20ik%20wil%20graag%20een%20prijs." target="_blank" rel="noopener">Vraag een prijs via WhatsApp</a>
+  <section class="lay" id="lay" aria-label="Straatwerk op Bonaire">
+    <div class="lay-stage">
+      <canvas class="lay-canvas" aria-hidden="true"></canvas>
+      <div class="wrap lay-copy">
+        <div class="lay-card">
+          <h1>Straatwerk<br>op Bonaire</h1>
+          <div class="hero-side">
+            <p>Opritten, terrassen, pleinen en wegen. Voor de overheid, voor aannemers en voor u thuis.</p>
+            <a class="btn" href="https://wa.me/5997011136?text=Bon%20dia%2C%20ik%20wil%20graag%20een%20prijs." target="_blank" rel="noopener">Vraag een prijs via WhatsApp</a>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <section class="wrap lay-photo">
     <figure class="hero-photo">
       <img src="img/courtyard-street.jpg" alt="Rood-bruine klinkers in keperverband langs de woningen van Courtyard Bonaire" width="1067" height="800" fetchpriority="high">
       <figcaption>Courtyard Bonaire. Klinkers in keperverband, met de hand gelegd.</figcaption>
@@ -126,6 +137,7 @@
 
 <a class="dock" href="https://wa.me/5997011136?text=Bon%20dia%2C%20ik%20wil%20graag%20een%20prijs." target="_blank" rel="noopener">Vraag een prijs via WhatsApp</a>
 
+<script src="js/hero.js" defer></script>
 <script src="site.js"></script>
 </body>
 </html>
