@@ -32,3 +32,19 @@
 .lay-mark img { filter: brightness(0) invert(1); }
 .lay-mark img { width: clamp(300px, 44vw, 680px); max-width: 86vw; }
 @media (max-width: 860px) { .lay-mark { top: 27%; } }
+
+/* under the hero: one Courtyard photo beside their own case for klinkers */
+.why { padding-top: 72px; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 40px 64px; align-items: center; }
+.why-pic { margin: 0; }
+.why-pic img { width: 100%; aspect-ratio: 4 / 3.3; object-fit: cover; object-position: 60% 60%; }
+.why-text h2 { font-size: clamp(34px, 4vw, 60px); }
+.why-lead { margin-top: 20px; font-size: 20px; line-height: 1.4; max-width: 36ch; }
+.why-list { margin: 30px 0 28px; border-top: 2px solid var(--blue); }
+.why-list div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.why-list dt { font-weight: 800; font-stretch: 112%; color: var(--blue); font-size: 18px; }
+.why-list dd { margin: 0; color: var(--mute); font-size: 17px; }
+@media (max-width: 860px) {
+  .why { grid-template-columns: 1fr; padding-top: 40px; gap: 28px; }
+  .why-list div { grid-template-columns: 1fr; }
+  .why-lead { font-size: 18px; }
+}
