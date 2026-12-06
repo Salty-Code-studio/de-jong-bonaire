@@ -114,9 +114,11 @@ const order = document.getElementById("order");
 if (order) order.addEventListener("submit", (e) => {
   e.preventDefault();
   const m2 = parseFloat(String(document.getElementById("m2").value).replace(",", "."));
-  const en = document.documentElement.lang === "en";
-  const msg = en
+  const lang = document.documentElement.lang;
+  const msg = lang === "en"
     ? `Bon dia De Jong B.V., I am interested in ${pick.textContent}${m2 > 0 ? `, for about ${m2} m²` : ""}. Could you send me a price?`
+    : lang === "pap"
+    ? `Bon dia De Jong B.V., mi ta interesá den ${pick.textContent}${m2 > 0 ? `, pa mas o ménos ${m2} m²` : ""}. Boso por manda mi un preis?`
     : `Bon dia De Jong B.V., ik heb interesse in ${pick.textContent}${m2 > 0 ? `, voor ongeveer ${m2} m²` : ""}. Kunt u mij een prijs sturen?`;
   window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 });

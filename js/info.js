@@ -14,11 +14,12 @@ if (form) {
     const ok = ["naam", "email", "onderwerp", "bericht"].every((k) => v(k));
     err.hidden = ok;
     if (!ok) { const first = [...form.elements].find((el) => el.required && !el.value.trim()); if (first) first.focus(); return; }
+    const L = { nl: ["Onderwerp", "Naam"], en: ["Subject", "Name"], pap: ["Tópiko", "Nòmber"] }[document.documentElement.lang] || ["Onderwerp", "Naam"];
     if (via === "mail") {
-      const body = `${v("bericht")}\n\nNaam: ${v("naam")}\nE-mail: ${v("email")}`;
+      const body = `${v("bericht")}\n\n${L[1]}: ${v("naam")}\nE-mail: ${v("email")}`;
       location.href = `mailto:${MAIL}?subject=${encodeURIComponent(v("onderwerp"))}&body=${encodeURIComponent(body)}`;
     } else {
-      const msg = `Bon dia De Jong B.V.\nOnderwerp: ${v("onderwerp")}\n\n${v("bericht")}\n\nNaam: ${v("naam")}\nE-mail: ${v("email")}`;
+      const msg = `Bon dia De Jong B.V.\n${L[0]}: ${v("onderwerp")}\n\n${v("bericht")}\n\n${L[1]}: ${v("naam")}\nE-mail: ${v("email")}`;
       window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     }
   });
