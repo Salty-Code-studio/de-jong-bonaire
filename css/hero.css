@@ -30,8 +30,8 @@
   transform: translate(-50%, -50%) translateY(calc((1 - var(--mark, 0)) * -28px)) scale(calc(.94 + .06 * var(--mark, 0)));
   pointer-events: none; filter: drop-shadow(0 2px 1px rgb(20 12 6 / .55)) drop-shadow(0 12px 22px rgb(20 12 6 / .55)); }
 .lay-mark img { filter: brightness(0) invert(1); }
-.lay-mark img { width: min(60vw, 840px, 38vh * 2.47); width: min(60vw, 840px, 38svh * 2.47); max-width: none; }
-@media (max-width: 860px) { .lay-mark { top: 27%; } .lay-mark img { width: 74vw; } }
+.lay-mark img { width: min(46vw, 640px, 30vh * 2.47); width: min(46vw, 640px, 30svh * 2.47); max-width: none; }
+@media (max-width: 860px) { .lay-mark { top: 27%; } .lay-mark img { width: 62vw; } }
 
 /* under the hero: one Courtyard photo beside their own case for klinkers */
 .why { padding-top: 72px; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 40px 64px; align-items: center; }
