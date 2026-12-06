@@ -16,13 +16,15 @@
 <link rel="stylesheet" href="../../css/case.css">
 <style>
 .sk-chap{padding:130px 0 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
-.sk-chap h2{font-size:clamp(34px,4.4vw,64px)}
+.sk-chap h2{font-size:clamp(26px,3vw,46px)}
 .sk-chap p{font-size:20px;margin-top:22px;max-width:34ch}
 .sk-nots{list-style:none;margin:0;padding:0;border-top:2px solid var(--blue)}
 .sk-nots li{padding:20px 0 18px;border-bottom:1px solid var(--line);font-weight:800;font-stretch:125%;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;color:var(--blue);font-size:clamp(30px,4.6vw,68px)}
-.sk-nots li.yes{color:var(--orange)}
+.mstep.np{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;border-top:2px solid var(--blue);padding-top:28px}
+.method>.wrap>h2{max-width:none;font-size:clamp(26px,3.6vw,52px)}
+.mstep.np p{margin-top:0;max-width:40ch}
 .ba.sk img{object-position:50% 52%}
-@media(max-width:860px){.case-head h1{font-size:7.4vw}.sk-chap{grid-template-columns:1fr;padding-top:88px}}
+@media(max-width:860px){.case-head h1{font-size:7.4vw}.sk-chap{grid-template-columns:1fr;padding-top:88px}.sk-chap h2,.method>.wrap>h2{font-size:7vw}.mstep.np{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body>
@@ -53,7 +55,7 @@
     <h1>Parkeerplaats op korte termijn</h1>
     <p class="case-lead">Kan het deze week af? Een modderpoel werd in een paar dagen een nette parkeerplaats.</p>
     <dl class="case-facts">
-      <div><dt>Steen</dt><dd>Klinkers in keperverband</dd></div>
+      <div><dt>Steen</dt><dd>Klinkers</dd></div>
       <div><dt>Werk</dt><dd>Parkeerplaats leggen</dd></div>
       <div><dt>Tijd</dt><dd>Een paar dagen</dd></div>
       <div><dt>Dienst</dt><dd><a href="../../diensten/straatwerk-en-sierbestrating/">Straatwerk en sierbestrating</a></dd></div>
@@ -75,15 +77,15 @@
 
   <section class="sk-chap wrap">
     <div>
-      <h2>Kan het deze week af?</h2>
-      <p>Voor ons is dat geen rare vraag. Ons team werkt met alle gereedschap dat we in huis hebben.</p>
+      <h2>Alle gereedschap in huis</h2>
+      <p>Voor ons is het geen rare vraag. Ons team werkt met alles wat we hebben.</p>
       <p>Een modderpoel is zo in een paar dagen een gastvrije ruimte.</p>
     </div>
     <ul class="sk-nots">
       <li>Geen modder meer</li>
       <li>Geen plassen meer</li>
       <li>Geen ongedierte</li>
-      <li class="yes">Een goede eerste indruk</li>
+      <li>Een goede eerste indruk</li>
     </ul>
   </section>
 
@@ -91,25 +93,13 @@
     <div class="wrap">
       <h2>Zo pakken wij een parkeerplaats aan</h2>
       <ol class="msteps">
-        <li class="mstep">
-          <figure class="mstep-pic">
-            <img src="../../img/k-work.jpg" alt="Een minishovel en een graafmachine op de zandvlakte naast het witte gebouw" width="1200" height="900" loading="lazy">
-            <figcaption>De machines staan op het zand. Een man loopt over het terrein.</figcaption>
-          </figure>
-          <div>
-            <h3>Eerst de grond</h3>
-            <p>Een minishovel en een graafmachine maken de grond klaar. Dat gaat snel.</p>
-          </div>
+        <li class="mstep np">
+          <h3>Eerst de grond</h3>
+          <p>Een laadschop en een graafmachine maken het zand klaar. Dat gaat snel.</p>
         </li>
-        <li class="mstep">
-          <figure class="mstep-pic">
-            <img src="../../img/k-lot.jpg" alt="De stenen liggen al over een groot deel van het terrein, met zand erbovenop" width="1200" height="900" loading="lazy">
-            <figcaption>De stenen liggen. Het zand ligt er nog op.</figcaption>
-          </figure>
-          <div>
-            <h3>Stenen erop</h3>
-            <p>Het terrein gaat dicht met klinkers. Daarna ligt er geen modder meer.</p>
-          </div>
+        <li class="mstep np">
+          <h3>Dan de stenen</h3>
+          <p>Het terrein gaat dicht met klinkers. Het zand ligt er daarna nog op.</p>
         </li>
         <li class="mstep">
           <figure class="mstep-pic">
@@ -117,8 +107,8 @@
             <figcaption>Zo gaat het leggen. Steen voor steen.</figcaption>
           </figure>
           <div>
-            <h3>Schuin gelegd</h3>
-            <p>De stenen liggen schuin in een visgraat. Dat is goed te zien op de laatste foto.</p>
+            <h3>Geen modder meer</h3>
+            <p>Er ligt een dichte laag stenen. Uw gasten komen binnen met schone voeten.</p>
           </div>
         </li>
       </ol>

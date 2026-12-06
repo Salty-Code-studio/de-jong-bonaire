@@ -19,17 +19,25 @@
 .vk-hero img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;object-position:50% 62%}
 .vk-hero figcaption{margin-top:12px}
 .vk-vs{padding:130px 0 0}
-.vk-vs h2{font-size:clamp(34px,4.4vw,64px);max-width:16ch}
+.vk-vs h2{font-size:clamp(30px,3.8vw,56px);max-width:18ch}
 .vk-cols{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:2px solid var(--blue)}
 .vk-col{padding:28px 56px 8px 0}
 .vk-col+.vk-col{padding:28px 0 8px 56px;border-left:1px solid var(--line)}
 .vk-col h3{margin:0;color:var(--blue);font-weight:800;font-stretch:125%;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;font-size:clamp(28px,3.4vw,52px)}
 .vk-col p{margin-top:18px;font-size:20px;max-width:30ch}
 .vk-col+.vk-col h3{color:var(--mute)}
-.vk-m1 img{object-position:92% 78%}
-.vk-m2 img{object-position:42% 22%}
+.vk-mt{margin-top:64px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.vk-mt canvas{display:block;width:100%;aspect-ratio:1000/620;background:#d9cba6}
+.vk-mt figcaption{color:var(--sand-ink);opacity:.85}
+.vk-pts{list-style:none;margin:0;padding:0;border-top:2px solid var(--blue)}
+.vk-pts li{padding:22px 0 20px;border-bottom:1px solid rgb(74 63 42 / .25);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;align-items:baseline}
+.vk-pts h3{margin:0;color:var(--blue);font-weight:800;font-stretch:125%;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;font-size:clamp(22px,2.2vw,32px);overflow-wrap:anywhere}
+.vk-pts p{margin:0;font-size:19px;color:var(--sand-ink)}
 @media(max-width:860px){
 .vk-vs{padding-top:88px}
+.vk-vs h2{font-size:7vw}
+.vk-mt{grid-template-columns:1fr;margin-top:40px}
+.vk-pts li{grid-template-columns:1fr}
 .vk-cols{grid-template-columns:1fr}
 .vk-col{padding:24px 0 6px}
 .vk-col+.vk-col{padding:24px 0 6px;border-left:0;border-top:1px solid var(--line)}
@@ -66,69 +74,49 @@
     <dl class="case-facts">
       <div><dt>Waar</dt><dd>Bij de opgang naar de brandweer</dd></div>
       <div><dt>Voor</dt><dd>WEB Bonaire legt nieuwe leidingen</dd></div>
-      <div><dt>Ons werk</dt><dd>Stenen eruit en terug</dd></div>
+      <div><dt>Steen</dt><dd>Klinkers</dd></div>
       <div><dt>Dienst</dt><dd><a href="../../diensten/grondwerk-en-riolering/">Grondwerk en riolering</a></dd></div>
     </dl>
   </header>
 
   <figure class="vk-hero wrap">
-    <img src="../../img/w-trench.jpg" alt="Een sleuf door een klinkerweg. De opgenomen stenen liggen naast de sleuf, de ploeg werkt eraan" width="1000" height="500" fetchpriority="high">
-    <figcaption>Een sleuf door de klinkerweg. De stenen liggen netjes naast de sleuf.</figcaption>
+    <img src="../../img/w-trench.jpg" alt="Een geëgaliseerd zandbed naast losse stapels klinkers. Achter de oranje tonnen ligt de open sleuf, een man werkt bij de stenen" width="1000" height="500" fetchpriority="high">
+    <figcaption>Voorin een geëgaliseerd zandbed. Achter de oranje tonnen ligt de open sleuf. De opgenomen stenen liggen los opgestapeld.</figcaption>
   </figure>
 
   <section class="vk-vs wrap">
-    <h2>Wat doet de weg onder de leiding?</h2>
+    <h2>Zo komt de leiding onder de weg</h2>
     <div class="vk-cols">
       <div class="vk-col">
         <h3>Klinkers</h3>
-        <p>De stenen worden steen voor steen opgeraapt.</p>
-        <p>Zo kan de weg open voor de leiding.</p>
-        <p>Bij de opgang naar de brandweer ging het zo.</p>
+        <p>Ons werk hoeft alleen steen voor steen opgeraapt te worden.</p>
+        <p>Dan kan de leiding onder de weg door.</p>
+        <p>Zo ging het bij de opgang naar de brandweer.</p>
       </div>
       <div class="vk-col">
         <h3>Asfalt of beton</h3>
         <p>Mannen zijn urenlang bezig met slijptollen en breekhamers.</p>
-        <p>Zo halen ze de aansluitende wegdelen weg.</p>
-        <p>Dat gebeurde op andere plaatsen.</p>
+        <p>Zo verwijderen ze de aansluitende wegdelen.</p>
+        <p>Dat gebeurt op andere plaatsen.</p>
       </div>
     </div>
   </section>
 
   <section class="method">
     <div class="wrap">
-      <h2>Zo gaat het met klinkers</h2>
-      <ol class="msteps">
-        <li class="mstep vk-m1">
-          <figure class="mstep-pic">
-            <img src="../../img/w-trench.jpg" alt="Een stapel opgenomen klinkers naast de sleuf" width="1000" height="500" loading="lazy">
-            <figcaption>De stenen stapelen zich op naast de weg.</figcaption>
-          </figure>
-          <div>
-            <h3>Stenen eruit</h3>
-            <p>Wij nemen de klinkers op. Steen voor steen, waar de leiding komt.</p>
-          </div>
-        </li>
-        <li class="mstep vk-m2">
-          <figure class="mstep-pic">
-            <img src="../../img/w-trench.jpg" alt="De sleuf in de weg, met oranje afzetbakens erachter" width="1000" height="500" loading="lazy">
-            <figcaption>De sleuf is open. Hier komt de leiding.</figcaption>
-          </figure>
-          <div>
-            <h3>Leiding erin</h3>
-            <p>De leiding is werk van WEB Bonaire. Dat doen wij niet zelf.</p>
-          </div>
-        </li>
-        <li class="mstep">
-          <figure class="mstep-pic">
-            <canvas class="lay-mini" data-pattern="halfsteens" aria-hidden="true"></canvas>
-            <figcaption>Zo gaat het terugleggen. Steen voor steen.</figcaption>
-          </figure>
-          <div>
-            <h3>Stenen terug</h3>
-            <p>Als de leiding ligt, gaan de stenen terug in de weg. Zonder slijptol.</p>
-          </div>
-        </li>
-      </ol>
+      <h2>Zo houdt Bonaire het werk eerlijk</h2>
+      <div class="vk-mt">
+        <figure class="mstep-pic">
+          <canvas class="lay-mini" data-pattern="halfsteens" aria-hidden="true"></canvas>
+          <figcaption>Klinkers gaan steen voor steen.</figcaption>
+        </figure>
+        <ul class="vk-pts">
+          <li><h3>Asfalt op doorgaande wegen</h3><p>Dat is wat Bonaire daar goed kan gebruiken.</p></li>
+          <li><h3>Klinkers in de zijstraten</h3><p>Aangrenzende wegen en straten krijgen klinkers.</p></li>
+          <li><h3>Werk dat verdeeld wordt</h3><p>Zo blijft de concurrentie gezond. Het werk gaat naar lokale bedrijven.</p></li>
+          <li><h3>Op tijd klaar</h3><p>Het werk wordt netjes en op tijd uitgevoerd.</p></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -136,7 +124,8 @@
     <div class="wrap result-say" style="padding-top:110px;border-top:0">
       <h2>Kies de vakman</h2>
       <div>
-        <p>Doorgaande wegen van asfalt. Aangrenzende straten van klinkers. Zo is er minder overlast voor bewoners en toeristen.</p>
+        <p>Zo is er minder overlast voor bewoners en toeristen.</p>
+        <p class="own">Heb er het gemak van.</p>
       </div>
     </div>
   </section>
