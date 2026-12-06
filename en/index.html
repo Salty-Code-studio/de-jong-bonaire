@@ -13,6 +13,7 @@
 <link rel="preload" as="image" href="../img/courtyard-street.jpg">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/case.css">
 </head>
 <body>
 
@@ -62,11 +63,12 @@
   <section class="patterns wrap" id="patroon">
     <h2>Pick a pattern</h2>
     <ul class="pat-row" id="pat-row">
-      <li><button type="button" aria-pressed="true" data-name="Herringbone"><img src="../img/cordia-herringbone.jpg" alt="Anthracite pavers in herringbone" loading="lazy" width="1200" height="1600"><b>Herringbone</b></button></li>
-      <li><button type="button" data-name="Fan pattern"><img src="../img/fan-pattern.jpg" alt="Pavers in a fan of red, yellow and grey" loading="lazy" width="1000" height="508"><b>Fan</b></button></li>
-      <li><button type="button" data-name="Hexagon tiles"><img src="../img/hexagon.jpg" alt="Grey hexagon tiles with an edge kerb" loading="lazy" width="1000" height="508"><b>Hexagon</b></button></li>
-      <li><button type="button" data-name="Cobbles"><img src="../img/cobble-path.jpg" alt="Path of dark cobbles between two pillars" loading="lazy" width="1000" height="506"><b>Cobble</b></button></li>
+      <li><button type="button" aria-pressed="true" data-name="Herringbone" data-pat="keper"><img src="../img/cordia-herringbone.jpg" alt="Anthracite pavers in herringbone" loading="lazy" width="1200" height="1600"><b>Herringbone</b></button></li>
+      <li><button type="button" data-name="Fan pattern" data-pat="waaier"><img src="../img/fan-pattern.jpg" alt="Pavers in a fan of red, yellow and grey" loading="lazy" width="1000" height="508"><b>Fan</b></button></li>
+      <li><button type="button" data-name="Hexagon tiles" data-pat="zeshoek"><img src="../img/hexagon.jpg" alt="Grey hexagon tiles with an edge kerb" loading="lazy" width="1000" height="508"><b>Hexagon</b></button></li>
+      <li><button type="button" data-name="Cobbles" data-pat="kassei"><img src="../img/cobble-path.jpg" alt="Path of dark cobbles between two pillars" loading="lazy" width="1000" height="506"><b>Cobble</b></button></li>
     </ul>
+    <div class="pat-stage"><canvas id="pat-canvas" aria-hidden="true"></canvas></div>
     <form class="order" id="order">
       <p class="order-pick">Chosen: <b id="pick" aria-live="polite">Herringbone</b></p>
       <label class="order-m2"><span>m²</span><input id="m2" type="number" inputmode="decimal" min="1" placeholder="40"></label>
@@ -74,17 +76,35 @@
     </form>
   </section>
 
-  <section class="work wrap">
-    <div class="work-head">
-      <h2>Laid on Bonaire</h2>
-      <a class="more" href="../projecten/">All projects</a>
-    </div>
-    <div class="mosaic">
-      <figure class="m-a"><img src="../img/airport-wob.jpg" alt="Light concrete pavers at the airport" loading="lazy" width="1000" height="506"><figcaption><b>Airport grounds</b> Government</figcaption></figure>
-      <figure class="m-b"><img src="../img/zebra-done.jpg" alt="Zebra crossing in white and anthracite pavers at the airport" loading="lazy" width="1000" height="508"><figcaption><b>Zebra crossings</b> Government</figcaption></figure>
-      <figure class="m-c"><img src="../img/boatyard-crew.jpg" alt="The crew lays grey pavers at Boatyard" loading="lazy" width="1600" height="1200"><figcaption><b>Boatyard</b> Business</figcaption></figure>
-      <figure class="m-d"><img src="../img/pool-terrace.jpg" alt="Terrace of large tiles around a new pool" loading="lazy" width="1200" height="1600"><figcaption><b>Pool terrace</b> Private</figcaption></figure>
-      <figure class="m-e"><img src="../img/palms-lot.jpg" alt="Parking area with palms from above" loading="lazy" width="1000" height="506"><figcaption><b>Grandwindsock</b> Development</figcaption></figure>
+  <section class="work" id="werk">
+    <div class="wrap">
+      <div class="work-head">
+        <h2>Laid on Bonaire</h2>
+        <a class="more" href="../projecten/">All projects</a>
+      </div>
+      <article class="tale-lead">
+        <div class="ba">
+          <img src="../img/z-after.jpg" alt="The new zebra crossing in white and anthracite pavers" loading="lazy" width="1000" height="500">
+          <img class="ba-before" src="../img/z-before.jpg" alt="The old zebra crossing with worn white paint on red pavers" loading="lazy" width="1000" height="500">
+          <span class="ba-line"></span>
+          <span class="ba-knob" aria-hidden="true">↔</span>
+          <span class="ba-tag l">Before</span>
+          <span class="ba-tag r">After</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Slide between the old and the new zebra crossing">
+        </div>
+        <div class="tale-text">
+          <h3>Zebra crossings at the airport</h3>
+          <p>Painted stripes wore away. We laid new zebra crossings in white and anthracite pavers.</p>
+          <a class="line" href="../portfolio-item/zebrapaden-vliegensvlug-gedaan/">Read the full story</a>
+        </div>
+      </article>
+      <ul class="tale-list">
+      <li><a class="tale" href="../portfolio-item/snelle-klus/"><img src="../img/k-done.jpg" alt="Finished car park in front of a white building" loading="lazy" width="1000" height="667"><h3>A car park at short notice</h3><p>Can it be done this week? A mud pit became a neat car park in a few days.</p></a></li>
+      <li><a class="tale" href="../portfolio-item/voordeel-van-klinkers-ten-opzichte-van-asfalt-of-beton/"><img src="../img/w-trench.jpg" alt="Trench through a paver road, the lifted stones stacked beside it" loading="lazy" width="1000" height="667"><h3>Pavers or asphalt?</h3><p>For WEB, pipes had to go under the road. Pavers are lifted stone by stone.</p></a></li>
+      <li><a class="tale" href="../portfolio-item/een-mooi-legpatroon/"><img src="../img/cobble-path.jpg" alt="Path of dark cobbles" loading="lazy" width="1000" height="667"><h3>A beautiful laying pattern</h3><p>Steps up, hill down, plateau up. A complex stone at every level.</p></a></li>
+      <li><a class="tale" href="../portfolio-item/bestratingen-voor-grandwindsock/"><img src="../img/palms-lot.jpg" alt="Parking area with palms from above" loading="lazy" width="1000" height="667"><h3>Paving for Grandwindsock</h3><p>A lot of pavers, kerbs, tiles and different sub-bases.</p></a></li>
+      <li><a class="tale" href="../portfolio-item/diverse-bestratingen-in-voorjaar-en-zomer-2021/"><img src="../img/house-2021.jpg" alt="New driveway at a house" loading="lazy" width="1000" height="667"><h3>Various paving, spring and summer 2021</h3><p>Driveways and squares. Within the agreed time, as quoted.</p></a></li>
+      </ul>
     </div>
   </section>
 
@@ -96,7 +116,10 @@
   </section>
 
   <section class="svc wrap" id="diensten">
-    <h2>What we do</h2>
+    <div class="svc-head">
+      <h2>What we do</h2>
+      <a class="more" href="../diensten/">All services</a>
+    </div>
     <ul class="svc-list">
       <li><a href="../diensten/straatwerk-en-sierbestrating/"><b>Paving</b><span>Driveways, terraces and squares, in any pattern.</span></a></li>
       <li><a href="../diensten/grondwerk-en-riolering/"><b>Groundwork and sewers</b><span>Ditches, ponds and trenches for sewers, gas, power and water.</span></a></li>
@@ -139,6 +162,7 @@
 <a class="dock" href="https://wa.me/5997011136?text=Bon%20dia%2C%20I%20would%20like%20a%20price." target="_blank" rel="noopener">Ask for a price on WhatsApp</a>
 
 <script src="../js/hero.js" defer></script>
+<script src="../js/case.js" defer></script>
 <script src="../site.js"></script>
 <script src="../js/nav.js"></script>
 </body>
