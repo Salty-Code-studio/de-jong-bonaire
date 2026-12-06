@@ -24,13 +24,14 @@
   function pick(list, r) { return list[Math.floor(r() * list.length)]; }
 
   // every stone: x, y, w, h in grid units, tone
-  function build(kind, cols, rows, r) {
+  function build(kind, cols, rows, r, tone) {
+    var KT = T[tone] || T.mix;
     var s = [], x, y, d;
     if (kind === "keper") {
       for (y = -2; y < rows + 2; y++) for (x = -2; x < cols + 2; x++) {
         d = ((x - y) % 4 + 4) % 4;
-        if (d === 0) s.push({ x: x, y: y, w: 2, h: 1, t: pick(T.mix, r) });
-        else if (d === 3) s.push({ x: x, y: y, w: 1, h: 2, t: pick(T.mix, r) });
+        if (d === 0) s.push({ x: x, y: y, w: 2, h: 1, t: pick(KT, r) });
+        else if (d === 3) s.push({ x: x, y: y, w: 1, h: 2, t: pick(KT, r) });
       }
     } else if (kind === "zebra") {
       var band = 4;
@@ -59,7 +60,7 @@
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       u = kind === "kassei" ? Math.max(18, W / 26) : Math.max(14, W / 30);
       r = rng(kind.length * 977 + 13);
-      stones = build(kind, Math.ceil(W / u) + 1, Math.ceil(H / u) + 1, r);
+      stones = build(kind, Math.ceil(W / u) + 1, Math.ceil(H / u) + 1, r, cv.dataset.tone);
     }
     function draw(p) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
