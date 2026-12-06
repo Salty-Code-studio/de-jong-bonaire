@@ -243,6 +243,8 @@
       }
     }
     stage.style.setProperty("--card", clamp((p - 0.04) * 8, 0, 1).toFixed(3));
+    var mk = clamp((p - 0.955) / 0.045, 0, 1);
+    stage.style.setProperty("--mark", (1 - Math.pow(1 - mk, 3)).toFixed(3));
   }
   function ease2(x) { return 1 - Math.pow(1 - x, 2.2); }
 
@@ -252,7 +254,7 @@
     var r = sec.getBoundingClientRect();
     var hh = parseFloat(getComputedStyle(sec).getPropertyValue("--hh")) || 76;
     var run = sec.offsetHeight - stage.offsetHeight;
-    return run > 0 ? 0.14 + 0.86 * clamp((hh - r.top) / run, 0, 1) : 1;
+    return run > 0 ? 0.14 + 0.86 * clamp((hh - r.top) / (run * 0.86), 0, 1) : 1; // last stretch holds the finished street
   }
 
   function frame() {
