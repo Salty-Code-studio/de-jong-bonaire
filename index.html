@@ -13,6 +13,7 @@
 <link rel="preload" as="image" href="img/courtyard-street.jpg">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/case.css">
 </head>
 <body>
 
@@ -62,11 +63,12 @@
   <section class="patterns wrap" id="patroon">
     <h2>Welk patroon wilt u?</h2>
     <ul class="pat-row" id="pat-row">
-      <li><button type="button" aria-pressed="true" data-name="Keperverband"><img src="img/cordia-herringbone.jpg" alt="Antraciet klinkers in keperverband" loading="lazy" width="1200" height="1600"><b>Keperverband</b></button></li>
-      <li><button type="button" data-name="Waaierverband"><img src="img/fan-pattern.jpg" alt="Klinkers in een waaier van rood, geel en grijs" loading="lazy" width="1000" height="508"><b>Waaier</b></button></li>
-      <li><button type="button" data-name="Zeshoekige tegels"><img src="img/hexagon.jpg" alt="Grijze zeshoekige tegels met opsluitband" loading="lazy" width="1000" height="508"><b>Zeshoek</b></button></li>
-      <li><button type="button" data-name="Kassei"><img src="img/cobble-path.jpg" alt="Pad van donkere kasseien tussen twee pilaren" loading="lazy" width="1000" height="506"><b>Kassei</b></button></li>
+      <li><button type="button" aria-pressed="true" data-name="Keperverband" data-pat="keper"><img src="img/cordia-herringbone.jpg" alt="Antraciet klinkers in keperverband" loading="lazy" width="1200" height="1600"><b>Keperverband</b></button></li>
+      <li><button type="button" data-name="Waaierverband" data-pat="waaier"><img src="img/fan-pattern.jpg" alt="Klinkers in een waaier van rood, geel en grijs" loading="lazy" width="1000" height="508"><b>Waaier</b></button></li>
+      <li><button type="button" data-name="Zeshoekige tegels" data-pat="zeshoek"><img src="img/hexagon.jpg" alt="Grijze zeshoekige tegels met opsluitband" loading="lazy" width="1000" height="508"><b>Zeshoek</b></button></li>
+      <li><button type="button" data-name="Kassei" data-pat="kassei"><img src="img/cobble-path.jpg" alt="Pad van donkere kasseien tussen twee pilaren" loading="lazy" width="1000" height="506"><b>Kassei</b></button></li>
     </ul>
+    <div class="pat-stage"><canvas id="pat-canvas" aria-hidden="true"></canvas></div>
     <form class="order" id="order">
       <p class="order-pick">Gekozen: <b id="pick" aria-live="polite">Keperverband</b></p>
       <label class="order-m2"><span>m²</span><input id="m2" type="number" inputmode="decimal" min="1" placeholder="40"></label>
@@ -74,17 +76,35 @@
     </form>
   </section>
 
-  <section class="work wrap">
-    <div class="work-head">
-      <h2>Gelegd op Bonaire</h2>
-      <a class="more" href="projecten/">Alle projecten</a>
-    </div>
-    <div class="mosaic">
-      <figure class="m-a"><img src="img/airport-wob.jpg" alt="Lichte betonklinkers op het terrein bij de luchthaven" loading="lazy" width="1000" height="506"><figcaption><b>Luchthaventerrein</b> Overheid</figcaption></figure>
-      <figure class="m-b"><img src="img/zebra-done.jpg" alt="Zebrapad van witte en antraciet klinkers bij de luchthaven" loading="lazy" width="1000" height="508"><figcaption><b>Zebrapaden</b> Overheid</figcaption></figure>
-      <figure class="m-c"><img src="img/boatyard-crew.jpg" alt="De ploeg legt grijze klinkers op het terrein van Boatyard" loading="lazy" width="1600" height="1200"><figcaption><b>Boatyard</b> Zakelijk</figcaption></figure>
-      <figure class="m-d"><img src="img/pool-terrace.jpg" alt="Terras van grote tegels rond een nieuw zwembad" loading="lazy" width="1200" height="1600"><figcaption><b>Terras rond zwembad</b> Particulier</figcaption></figure>
-      <figure class="m-e"><img src="img/palms-lot.jpg" alt="Parkeerterrein met palmen van bovenaf" loading="lazy" width="1000" height="506"><figcaption><b>Grandwindsock</b> Projectbouw</figcaption></figure>
+  <section class="work" id="werk">
+    <div class="wrap">
+      <div class="work-head">
+        <h2>Gelegd op Bonaire</h2>
+        <a class="more" href="projecten/">Alle projecten</a>
+      </div>
+      <article class="tale-lead">
+        <div class="ba">
+          <img src="img/z-after.jpg" alt="Het nieuwe zebrapad van witte en antraciet klinkers" loading="lazy" width="1000" height="500">
+          <img class="ba-before" src="img/z-before.jpg" alt="Het oude zebrapad met afgesleten witte verf op rode klinkers" loading="lazy" width="1000" height="500">
+          <span class="ba-line"></span>
+          <span class="ba-knob" aria-hidden="true">↔</span>
+          <span class="ba-tag l">Voor</span>
+          <span class="ba-tag r">Na</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Schuif tussen het oude en het nieuwe zebrapad">
+        </div>
+        <div class="tale-text">
+          <h3>Zebrapaden bij de luchthaven</h3>
+          <p>Geverfde strepen sleten weg. Wij legden nieuwe zebrapaden in witte en antraciet klinkers.</p>
+          <a class="line" href="portfolio-item/zebrapaden-vliegensvlug-gedaan/">Lees het hele verhaal</a>
+        </div>
+      </article>
+      <ul class="tale-list">
+      <li><a class="tale" href="portfolio-item/snelle-klus/"><img src="img/k-done.jpg" alt="Afgeronde parkeerplaats voor een wit gebouw" loading="lazy" width="1000" height="667"><h3>Parkeerplaats op korte termijn</h3><p>Kan het deze week af? Een modderpoel werd in een paar dagen een nette parkeerplaats.</p></a></li>
+      <li><a class="tale" href="portfolio-item/voordeel-van-klinkers-ten-opzichte-van-asfalt-of-beton/"><img src="img/w-trench.jpg" alt="Sleuf door een klinkerweg, de opgenomen stenen liggen ernaast" loading="lazy" width="1000" height="667"><h3>Klinkers of asfalt?</h3><p>Voor WEB moesten er leidingen onder de weg door. Klinkers raap je steen voor steen op.</p></a></li>
+      <li><a class="tale" href="portfolio-item/een-mooi-legpatroon/"><img src="img/cobble-path.jpg" alt="Pad van donkere kasseien" loading="lazy" width="1000" height="667"><h3>Een mooi legpatroon</h3><p>Trapje op, heuveltje af, plateautje op. Een complexe steen op elk niveau.</p></a></li>
+      <li><a class="tale" href="portfolio-item/bestratingen-voor-grandwindsock/"><img src="img/palms-lot.jpg" alt="Parkeerterrein met palmen van bovenaf" loading="lazy" width="1000" height="667"><h3>Bestratingen voor Grandwindsock</h3><p>Heel veel klinkers, banden, tegels en verschillende ondergronden.</p></a></li>
+      <li><a class="tale" href="portfolio-item/diverse-bestratingen-in-voorjaar-en-zomer-2021/"><img src="img/house-2021.jpg" alt="Nieuwe oprit bij een woning" loading="lazy" width="1000" height="667"><h3>Diverse bestratingen 2021</h3><p>Opritten en pleinen. Binnen de afgesproken tijd, volgens de offerte.</p></a></li>
+      </ul>
     </div>
   </section>
 
@@ -96,7 +116,10 @@
   </section>
 
   <section class="svc wrap" id="diensten">
-    <h2>Wat we doen</h2>
+    <div class="svc-head">
+      <h2>Wat we doen</h2>
+      <a class="more" href="diensten/">Alle diensten</a>
+    </div>
     <ul class="svc-list">
       <li><a href="diensten/straatwerk-en-sierbestrating/"><b>Straatwerk en sierbestrating</b><span>Opritten, terrassen en pleinen, in elk legpatroon.</span></a></li>
       <li><a href="diensten/grondwerk-en-riolering/"><b>Grondwerk en riolering</b><span>Greppels, vijvers en sleuven voor riolering, gas, licht en water.</span></a></li>
@@ -139,6 +162,7 @@
 <a class="dock" href="https://wa.me/5997011136?text=Bon%20dia%2C%20ik%20wil%20graag%20een%20prijs." target="_blank" rel="noopener">Vraag een prijs via WhatsApp</a>
 
 <script src="js/hero.js" defer></script>
+<script src="js/case.js" defer></script>
 <script src="site.js"></script>
 <script src="js/nav.js"></script>
 </body>
