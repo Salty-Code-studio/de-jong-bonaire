@@ -102,25 +102,26 @@ function patternStage(cv) {
 const stageCv = document.getElementById("pat-canvas");
 const stage = stageCv ? patternStage(stageCv) : null;
 
-/* pattern picker to WhatsApp */
+/* pattern picker: carries the chosen pattern and m2 on to the quote page */
 const pats = document.querySelectorAll("#pat-row button");
 const pick = document.getElementById("pick");
-pats.forEach((b) => b.addEventListener("click", () => {
-  pats.forEach((p) => p.setAttribute("aria-pressed", p === b));
-  pick.textContent = b.dataset.name;
-  if (stage) stage.lay(b.dataset.pat);
-}));
+let chosen = "keper";
+pats.forEach((b) => {
+  if (b.getAttribute("aria-pressed") === "true" && b.dataset.pat) chosen = b.dataset.pat;
+  b.addEventListener("click", () => {
+    pats.forEach((p) => p.setAttribute("aria-pressed", p === b));
+    pick.textContent = b.dataset.name;
+    chosen = b.dataset.pat;
+    if (stage) stage.lay(b.dataset.pat);
+  });
+});
 const order = document.getElementById("order");
 if (order) order.addEventListener("submit", (e) => {
   e.preventDefault();
   const m2 = parseFloat(String(document.getElementById("m2").value).replace(",", "."));
-  const lang = document.documentElement.lang;
-  const msg = lang === "en"
-    ? `Bon dia De Jong B.V., I am interested in ${pick.textContent}${m2 > 0 ? `, for about ${m2} m²` : ""}. Could you send me a price?`
-    : lang === "pap"
-    ? `Bon dia De Jong B.V., mi ta interesá den ${pick.textContent}${m2 > 0 ? `, pa mas o ménos ${m2} m²` : ""}. Boso por manda mi un preis?`
-    : `Bon dia De Jong B.V., ik heb interesse in ${pick.textContent}${m2 > 0 ? `, voor ongeveer ${m2} m²` : ""}. Kunt u mij een prijs sturen?`;
-  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  const q = new URLSearchParams({ patroon: chosen });
+  if (m2 > 0) q.set("m2", String(m2));
+  location.href = `offerte/?${q}`; // relative: offerte/ on nl, en/offerte/ on en
 });
 
 /* phone: WhatsApp bar once the hero button is out of view */
