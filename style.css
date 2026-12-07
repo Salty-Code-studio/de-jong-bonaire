@@ -175,3 +175,9 @@ figcaption { font-size: 14px; color: var(--mute); margin-top: 10px; }
 .langs a[aria-current="true"] { color: var(--blue); text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 @media (max-width: 860px) { .top-act { gap: 10px; } .langs a { padding: 6px 3px; font-size: 13px; } .top-tel { font-size: 15px; } }
 @media (max-width: 400px) { .top-tel { display: none; } }
+
+/* header quote button */
+.nav .nav-quote { background: var(--orange); color: #fff; padding: 10px 16px; margin: -10px 0; }
+.nav .nav-quote:hover, .nav .nav-quote[aria-current="page"] { background: #e04b00; color: #fff; }
+@media (max-width: 1100px) and (min-width: 861px) { .nav { gap: 20px; } .top-in { gap: 24px; } }
+@media (max-width: 860px) { .menu-open .nav .nav-quote { margin: 18px 0 0; padding: 18px 16px; text-align: center; border-bottom: 0; } }
