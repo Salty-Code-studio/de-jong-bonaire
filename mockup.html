@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>saltycodestudio × De Jong B.V. | Over dit proefontwerp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#F2EBDD;--teal:#0E3A40;--coral:#FF6F59;--sky:#4FA8C9;--ink:#1C2B2E;--line:#DCD2BF;--soft:#4E5F62}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--sand);color:var(--ink);font:400 17px/1.7 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration-color:var(--coral);text-underline-offset:3px}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:76px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--teal);text-decoration:none;font:600 22px/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.back{font:500 14px "Space Grotesk",sans-serif;color:var(--teal);text-decoration:none;border:1.5px solid var(--teal);padding:9px 16px;border-radius:2px;transition:background .2s,color .2s}
+.back:hover{background:var(--teal);color:var(--sand)}
+.hero{background:var(--teal);color:var(--sand);position:relative;overflow:hidden}
+.hero .wrap{padding-top:72px;padding-bottom:72px;position:relative;z-index:1}
+.hero::after{content:"";position:absolute;right:-60px;bottom:-40px;width:420px;height:240px;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 210 120' fill='none'%3E%3Cg stroke='%23F2EBDD' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 66 C 40 42 56 42 70 58 C 84 74 100 74 118 50'/%3E%3Cpath d='M176 36 L142 59 L176 82'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain}
+.tag{display:inline-flex;align-items:center;gap:10px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);border:1px solid rgba(242,235,221,.35);padding:7px 12px;border-radius:2px;margin-bottom:32px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--coral);display:inline-block}
+.collab{display:flex;align-items:center;gap:clamp(14px,3vw,28px);flex-wrap:wrap;margin-bottom:28px}
+.collab .sc{display:inline-flex;align-items:center;gap:14px;font:600 clamp(30px,5vw,52px)/1 "Space Grotesk",sans-serif;letter-spacing:-.035em;color:var(--sand)}
+.collab .x{font:400 clamp(28px,4vw,44px)/1 "Space Grotesk",sans-serif;color:var(--coral)}
+.collab .ha{font:300 clamp(34px,5.4vw,58px)/1 "Zodiak",Georgia,serif;color:var(--sand)}
+.collab .ha i{font-weight:400;font-style:italic}
+h1{font:500 clamp(22px,2.6vw,28px)/1.35 "Space Grotesk",sans-serif;letter-spacing:-.01em;max-width:34ch;color:var(--sand)}
+.hero p{margin-top:16px;color:rgba(242,235,221,.78);max-width:60ch}
+main .wrap{padding-top:56px;padding-bottom:40px}
+.warn{background:#fff;border:1px solid var(--line);border-left:4px solid var(--coral);padding:24px 26px;border-radius:2px;margin-bottom:16px}
+.warn p{color:var(--ink);font-weight:500}
+section{border-top:1px solid var(--line);padding:34px 0}
+section h2{font:600 24px/1.25 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:var(--teal);margin-bottom:12px;display:flex;gap:14px;align-items:baseline}
+section h2::before{content:"~<";font:500 14px "JetBrains Mono",monospace;color:var(--coral)}
+p,li{color:#33474A;max-width:70ch}
+p+p{margin-top:12px}
+ul{padding-left:20px;margin-top:10px} li{margin:6px 0} li::marker{color:var(--coral)}
+.cta{background:var(--ink);color:var(--sand);border-radius:2px;padding:40px clamp(24px,4vw,48px);margin:24px 0 72px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h3{font:600 clamp(24px,3vw,32px)/1.15 "Space Grotesk",sans-serif;letter-spacing:-.025em;max-width:20ch}
+.cta p{color:rgba(242,235,221,.7);margin-top:8px}
+.cta .btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:500 15px "Space Grotesk",sans-serif;text-decoration:none;padding:13px 20px;border-radius:2px;background:var(--coral);color:var(--ink);transition:filter .2s}
+.btn:hover{filter:brightness(1.06)}
+.btn.o{background:transparent;color:var(--sand);border:1.5px solid rgba(242,235,221,.5)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:30px;font:400 13px "JetBrains Mono",monospace;color:var(--soft)}
+footer .brand{font-size:17px}
+</style>
+<style>.back{white-space:nowrap}@media(max-width:480px){header .brand{font-size:18px;gap:6px}header .wrap{gap:10px}header .brand svg{width:32px}.back{font-size:12.5px;padding:8px 9px}}</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://saltycodestudio.com" target="_blank" rel="noopener"><svg viewBox="0 0 210 120" width="40" height="23" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M22 66 C 40 42 56 42 70 58 C 84 74 100 74 118 50"/><path d="M176 36 L142 59 L176 82"/></g></svg>saltycodestudio</a>
+  <a class="back" href="index.html">Naar het ontwerp</a>
+</div></header>
+<div class="hero"><div class="wrap">
+  <span class="tag"><i></i>Mogelijke samenwerking · Proefontwerp</span>
+  <div class="collab"><span class="sc"><svg viewBox="0 0 210 120" width="58" height="33" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M22 66 C 40 42 56 42 70 58 C 84 74 100 74 118 50"/><path d="M176 36 L142 59 L176 82"/></g></svg>saltycodestudio</span><span class="x">×</span><span class="ha">De Jong B.V.</span></div>
+  <h1>Een websiteontwerp dat wij maakten voor De Jong B.V. Het is een voorstel, geen live website.</h1>
+  <p>Salty Code Studio maakte deze demo om te laten zien hoe de nieuwe website van De Jong B.V. eruit kan zien. Dit is niet de officiële website.</p>
+</div></div>
+<main><div class="wrap">
+<div class="warn"><p>Het ontwerp, de opbouw, de code en de door ons geschreven teksten zijn van Salty Code Studio en worden beschermd door het auteursrecht. Alle rechten voorbehouden. Je mag niets hiervan kopiëren, namaken of hergebruiken zonder onze schriftelijke toestemming.</p></div>
+
+<section>
+<h2>Waar dit ontwerp voor is</h2>
+<p>De Jong B.V. kan dit ontwerp bekijken en met ons bespreken. Je kunt er geen rechten aan ontlenen. Prijzen, aanbod en contactgegevens kunnen verouderd zijn. Neem altijd contact op met De Jong B.V. zelf voordat je iets boekt of koopt.</p>
+<p>Knoppen, formulieren en telefoonnummers kunnen naar het echte bedrijf leiden. Gebruik ze alleen als je echt contact wilt met De Jong B.V.</p>
+</section>
+
+<section>
+<h2>Eigendom en auteursrecht</h2>
+<p>Het auteursrecht op dit ontwerp is van Salty Code Studio. Dat geldt voor de vormgeving, de indeling, de interactie, de code en de teksten die wij schreven. Auteursrecht ontstaat vanzelf zodra een werk is gemaakt.</p>
+<p>Dit ontwerp bekijken geeft je geen recht om het te gebruiken. Rechten gaan alleen over op een klant als dat schriftelijk is afgesproken en alles is betaald.</p>
+</section>
+
+<section>
+<h2>Wat niet mag</h2>
+<p>Zonder schriftelijke toestemming van Salty Code Studio mag je niet:</p>
+<ul>
+<li>het ontwerp, de code, beelden of teksten kopiëren, downloaden of opslaan voor hergebruik;</li>
+<li>dit ontwerp geheel of voor een belangrijk deel namaken, zelf of via een ander;</li>
+<li>screenshots of code gebruiken als voorbeeld of startpunt voor een andere website;</li>
+<li>het ontwerp, screenshots of code in AI-tools zetten om het na te maken;</li>
+<li>dit werk publiceren, verkopen of als je eigen werk laten zien.</li>
+</ul>
+<p>Wie dit toch doet, kan inbreuk maken op ons auteursrecht. Wij kunnen dan vragen om verwijdering en om een schadevergoeding.</p>
+</section>
+
+<section>
+<h2>Namen, logo's en foto's van anderen</h2>
+<p>De naam en het logo van De Jong B.V. zijn van De Jong B.V. Andere merknamen, logo's, foto's en beelden zijn van hun eigen rechthebbenden. Dat ze hier staan, betekent niet dat zij bij dit ontwerp of bij Salty Code Studio horen.</p>
+</section>
+
+<section>
+<h2>Vragen, of iets laten verwijderen</h2>
+<p>Ben je van De Jong B.V., of staat hier iets van jou? Mail <a href="mailto:info@saltycodestudio.com">info@saltycodestudio.com</a>. We reageren snel en halen het weg waar dat nodig is.</p>
+</section>
+
+<div class="cta">
+  <div><h3>De Jong B.V., zullen we dit samen bouwen?</h3><p>Eén gesprek, zonder verplichtingen.</p></div>
+  <div class="btns"><a class="btn" href="mailto:info@saltycodestudio.com?subject=De%20Jong%20B.V.%20website">Mail ons</a><a class="btn o" href="https://saltycodestudio.com" target="_blank" rel="noopener">saltycodestudio.com</a></div>
+</div>
+</div></main>
+<footer><div class="wrap">
+  <a class="brand" href="https://saltycodestudio.com" target="_blank" rel="noopener"><svg viewBox="0 0 210 120" width="30" height="17" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M22 66 C 40 42 56 42 70 58 C 84 74 100 74 118 50"/><path d="M176 36 L142 59 L176 82"/></g></svg>saltycodestudio</a>
+  <span>© 2026 Salty Code Studio · Bijgewerkt op 22 dec 2026</span>
+</div></footer>
+</body>
+</html>
